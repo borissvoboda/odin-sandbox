@@ -17,4 +17,11 @@ main :: proc() {
         fmt.println(i)
     }
 
+  add :: proc(a: int, b: int) -> int {
+    return a + b
+  }
+
+  fmt.println(add(3,2))
+
+
 }
