@@ -23,5 +23,13 @@ main :: proc() {
 
   fmt.println(add(3,2))
 
+  THIS_CONST :: "Bulgarian one"
 
+  // error
+  // THIS_CONST = 444
+
+  fmt.println(THIS_CONST)
+
+
+  fmt.println(add(3,2))
 }
